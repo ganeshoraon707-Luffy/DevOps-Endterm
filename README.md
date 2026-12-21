@@ -30,7 +30,7 @@ VirtualBox Ubuntu Server (10.0.2.15)
 
 &#x20;   v
 
-Nginx HTTP Gateway (Port 80)
+Nginx Reverse Proxy (HTTP Port 80)
 
 &#x20;   |
 
