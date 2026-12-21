@@ -1,0 +1,11 @@
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.gunicorn/
+.pytest_cache/
+.idea/
+.vscode/
+.lesshst
